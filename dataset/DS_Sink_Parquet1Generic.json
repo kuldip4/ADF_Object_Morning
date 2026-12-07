@@ -1,0 +1,32 @@
+{
+	"name": "DS_Sink_Parquet1Generic",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureDataLakeStorage1Parquet",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"WTABLE_NAME": {
+				"type": "string"
+			}
+		},
+		"folder": {
+			"name": "DS_SukDE"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@concat(dataset().WTABLE_NAME,'.parquet')",
+					"type": "Expression"
+				},
+				"fileSystem": "allwithoutscema"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

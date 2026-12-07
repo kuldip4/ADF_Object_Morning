@@ -1,0 +1,16 @@
+{
+	"name": "DevKuldipDE",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "5c6ce7e4-2cfd-422e-9af1-62193f12d190",
+		"tenantId": "6d5780f8-d84a-493b-9f06-758ee27e11b0"
+	}
+}

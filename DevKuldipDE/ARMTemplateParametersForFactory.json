@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "DevKuldipDE"
+		},
+		"AzureDataLakeStorage1Parquet_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorageDEV_accountKey": {
+			"value": ""
+		},
+		"AzureSqlDatabase1_password": {
+			"value": ""
+		},
+		"LS_AzureSqlDatabase2_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1Parquet_properties_typeProperties_url": {
+			"value": "https://retails360project.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageDEV_properties_typeProperties_url": {
+			"value": "https://retails360project.dfs.core.windows.net/"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "retail360db.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "Retail360_Source"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "testadmin"
+		},
+		"LS_AzureSqlDatabase2_properties_typeProperties_server": {
+			"value": "mydevserver001.database.windows.net"
+		},
+		"LS_AzureSqlDatabase2_properties_typeProperties_database": {
+			"value": "adventureworks"
+		},
+		"LS_AzureSqlDatabase2_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		}
+	}
+}
